@@ -15,5 +15,5 @@ metadata_details:
     - ocsf
     - network-activity
     - authentication
-  version: "v1.3.0"
+  version: "1.3.1"
   author: Mario Ciccarelli (mario.ciccarelli@sentinelone.com)
