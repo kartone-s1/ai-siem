@@ -7,5 +7,5 @@ metadata_details:
   dependency_summary: "Requires DSM Log Center syslog forwarding with the Connection and WinFileService logs enabled."
   performance_impact: "Minimal - one frame match plus at most one body fragment match per line."
   tags: "synology, dsm, nas, smb, syslog, ocsf, parser"
-  version: "2.0.1"
+  version: "2.0.2"
   author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
