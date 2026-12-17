@@ -7,5 +7,5 @@ metadata_details:
   dependency_summary: "Requires array syslog notification and iLO 5 remote syslog to be enabled."
   performance_impact: "Minimal - one frame match per shape plus a repeating key=value extractor."
   tags: "dell, emc, powervault, hpe, ilo, storage, syslog, rfc5424, ocsf, parser"
-  version: "2.0.0"
+  version: "2.0.1"
   author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
