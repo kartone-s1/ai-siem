@@ -7,5 +7,5 @@ metadata_details:
   dependency_summary: "Requires the PCVM rsyslog forwarder configured to deliver single-line RFC 3164 syslog with an RFC 3339 timestamp."
   performance_impact: "Moderate - one frame match plus one anchored detail match per line, with per-shape rewrites on the busiest producers."
   tags: "nutanix, prism-central, pcvm, ahv, syslog, auditd, sshd, sudo, iptables, ocsf, parser"
-  version: "1.0.0"
+  version: "1.0.1"
   author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
