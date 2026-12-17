@@ -73,6 +73,11 @@ metadata_details:
         (5424) and bare ": ".
 
   changelog:
+    - version: 1.2.1
+      change: >
+        Added a capture-free catch-all format so a line outside the expected framing
+        still carries the dataSource attributes (root attributes attach only to lines
+        some format matched).
     - version: 1.2.0
       change: >
         Mirror the authenticated OpenVPN account onto actor.user.name (in addition to
@@ -92,5 +97,5 @@ metadata_details:
 
   performance_impact: Low - bounded line-fragment formats, single mappings pass.
   tags: pfsense, netgate, firewall, ipsec, openvpn, vpn, ocsf, network-activity, authentication
-  version: 1.2.0
+  version: 1.2.1
   author: Mario Ciccarelli (mario.ciccarelli@sentinelone.com)
