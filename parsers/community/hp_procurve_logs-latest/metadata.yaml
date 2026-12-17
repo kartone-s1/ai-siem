@@ -1,0 +1,11 @@
+metadata_details:
+  purpose: "Parser for HP ProCurve / HPE Aruba ArubaOS-Switch syslog, normalised to OCSF (Network Activity, Authentication, SSH Activity)."
+  datasource_vendor: "HPE"
+  dataSource: "HP ProCurve"
+  format: "syslog"
+  ingestion_method: "syslog"
+  dependency_summary: "Requires ProCurve / ArubaOS-Switch syslog forwarding in the default BSD (RFC 3164) format: <PRI>MMM dd HH:mm:ss <host> <event-id> <subsystem>: <text>."
+  performance_impact: "Minimal - one non-halting frame format plus one halting format per event id, with a single catch-all."
+  tags: "hp, hpe, procurve, aruba, arubaos-switch, switch, network, poe, lldp, stp, snmp, syslog, ocsf, parser"
+  version: "1.0.0"
+  author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
