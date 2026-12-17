@@ -7,5 +7,5 @@ metadata_details:
   dependency_summary: "Requires ASA syslog forwarding with message ids in the %ASA-<severity>-<id> format."
   performance_impact: "Minimal - one frame match plus one halting format per message id."
   tags: "cisco, asa, firewall, vpn, syslog, ocsf, parser"
-  version: "1.0.2"
+  version: "1.0.3"
   author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
