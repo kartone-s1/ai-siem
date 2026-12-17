@@ -7,5 +7,5 @@ metadata_details:
   dependency_summary: "Requires an IBM i syslog forwarder delivering single-line BSD syslog."
   performance_impact: "Minimal - one frame match plus one fragment match per record type."
   tags: "ibm, as400, ibm-i, audit-journal, syslog, ocsf, parser"
-  version: "1.0.0"
+  version: "1.0.1"
   author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
