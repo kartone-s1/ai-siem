@@ -7,5 +7,5 @@ metadata_details:
   dependency_summary: "Requires the ESXi host to forward its logs by syslog with ISO 8601 timestamps."
   performance_impact: "Minimal - one anchored format per daemon."
   tags: "vmware, esxi, syslog, ocsf, parser"
-  version: "1.0.0"
+  version: "1.0.1"
   author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
