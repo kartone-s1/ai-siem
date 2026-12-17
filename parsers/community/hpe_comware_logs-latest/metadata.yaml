@@ -1,0 +1,11 @@
+metadata_details:
+  purpose: "Parser for HPE / H3C Comware V7 switch syslog, normalised to OCSF (Authentication, SSH Activity, API Activity, Network Activity)."
+  datasource_vendor: "HPE"
+  dataSource: "HPE Comware"
+  format: "syslog"
+  ingestion_method: "syslog"
+  dependency_summary: "Requires Comware info-center loghost forwarding with the default timestamp format (MMM dd HH:mm:ss yyyy) and the %%<ver><MODULE>/<sev>/<MNEMONIC> message header."
+  performance_impact: "Minimal - one non-halting envelope format plus one halting format per message shape."
+  tags: "hpe, h3c, comware, switch, network, ssh, cli, lldp, stp, syslog, ocsf, parser"
+  version: "1.0.0"
+  author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
