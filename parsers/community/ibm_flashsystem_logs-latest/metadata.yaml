@@ -19,7 +19,7 @@ metadata_details:
     plus a single mappings pass. No repeating catch-all and no line groupers.
   tags: ibm, flashsystem, storage, ssh, authentication, audit, api-activity,
     syslog, ocsf, parser
-  version: 1.0.0
+  version: 1.0.1
   author: Mario Ciccarelli (mario.ciccarelli@sentinelone.com)
   log_format: BSD syslog (RFC 3164), no year in timestamp
   ocsf_classes:
