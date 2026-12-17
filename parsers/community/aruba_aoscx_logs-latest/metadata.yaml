@@ -7,5 +7,5 @@ metadata_details:
   dependency_summary: "Requires AOS-CX syslog forwarding in RFC 5424 format; the Event|<id>|<level>|<module>|<instance>|<text> body shape is the AOS-CX default."
   performance_impact: "Minimal - one halting format per event id, ordered most-specific-first, with four catch-alls."
   tags: "hpe, aruba, aos-cx, switch, network, poe, lldp, cdp, stp, syslog, ocsf, parser"
-  version: "1.0.0"
+  version: "1.0.1"
   author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
