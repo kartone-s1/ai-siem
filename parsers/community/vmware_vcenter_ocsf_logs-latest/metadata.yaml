@@ -7,5 +7,5 @@ metadata_details:
   dependency_summary: "Requires the appliance to forward its logs by syslog in RFC 5424 format."
   performance_impact: "Minimal - one anchored format per service."
   tags: "vmware, vcenter, vcsa, syslog, rfc5424, ocsf, parser"
-  version: "1.0.0"
+  version: "1.0.1"
   author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
