@@ -7,5 +7,5 @@ metadata_details:
   dependency_summary: "Requires ONTAP EMS event forwarding to a syslog destination with kern_audit enabled."
   performance_impact: "Minimal - one frame match plus one fragment match and a few rewrites."
   tags: "netapp, ontap, kern_audit, storage, syslog, ocsf, parser"
-  version: "1.1.1"
+  version: "1.1.2"
   author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
