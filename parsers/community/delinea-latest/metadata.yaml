@@ -7,5 +7,5 @@ metadata_details:
   dependency_summary: "Requires Secret Server to send CEF audit events over syslog."
   performance_impact: "Minimal - one CEF frame match plus per-signature formats."
   tags: "delinea, thycotic, secret-server, cef, syslog, ocsf, parser"
-  version: "1.2.1"
+  version: "1.2.2"
   author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
