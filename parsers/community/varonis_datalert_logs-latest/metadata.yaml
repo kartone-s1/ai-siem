@@ -16,5 +16,5 @@ metadata_details:
     activity_name: "Create"
     type_uid: 200101
   tags: "varonis, datalert, datadvantage, leef, syslog, threat_model, alert, security_finding, ocsf, parser"
-  version: "1.0.4"
+  version: "1.0.5"
   author: Mario Ciccarelli (mario.ciccarelli@sentinelone.com)
