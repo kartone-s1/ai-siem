@@ -1,0 +1,11 @@
+metadata_details:
+  purpose: "Parser for Linux auth/authpriv syslog (OpenSSH sshd and sftp-server, pam_unix, systemd-logind, PBIS pam_lsass), normalised to OCSF (Authentication, SSH Activity, File System Activity)."
+  datasource_vendor: "Linux"
+  dataSource: "Linux Auth"
+  format: "syslog"
+  ingestion_method: "syslog"
+  dependency_summary: "Requires the auth and authpriv facilities forwarded in BSD (RFC 3164) format: <PRI>MMM dd HH:mm:ss <host> <process>[<pid>]: <text>. SFTP file operations appear only when sftp-server / internal-sftp runs with -l INFO or higher."
+  performance_impact: "Minimal - two non-halting formats (syslog frame, sftp path split) plus one halting format per message shape, with a single catch-all."
+  tags: "linux, sshd, openssh, sftp, pam, pam_unix, systemd-logind, sudo, pbis, lsass, authentication, syslog, ocsf, parser"
+  version: "1.0.1"
+  author: "Mario Ciccarelli (mario.ciccarelli@sentinelone.com)"
