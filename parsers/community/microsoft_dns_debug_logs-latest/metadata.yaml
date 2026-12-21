@@ -1,0 +1,11 @@
+metadata_details:
+  purpose: "Parses Microsoft Windows Server DNS debug log PACKET lines into OCSF DNS Activity (4003) events."
+  datasource_vendor: "Microsoft"
+  dataSource: "Microsoft DNS Server"
+  format: "Windows DNS debug log, one PACKET line per DNS packet"
+  ingestion_method: "SentinelOne log collection of the DNS debug log file"
+  dependency_summary: "None"
+  performance_impact: "Low"
+  tags: "microsoft, windows, dns, ocsf, dns-activity"
+  version: "1.0.0"
+  author: "Mario Ciccarelli"
